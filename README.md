@@ -26,16 +26,22 @@ Everything is listed in `https://data.strompreise-schweiz.ch/bkw/index.json`.
 
 ## What a household pays
 
-Start here. A product is what a customer pays: energy, grid, metering and fees together, excluding
-VAT. `total.fixed` holds the prices per month, `total.windows` the prices per kWh by time of day.
+Start here. A product is what a customer pays, excluding VAT. `total` holds energy, grid and metering:
+`total.fixed` the prices per month, `total.windows` the prices per kWh by time of day. The regional
+fees depend on where the customer lives and come on top: `regionalFees.cantons` and
+`regionalFees.municipalities`, add the entry of your canton and of your municipality.
 
 | Product | Years | Stable URL |
 |---|---|---|
 | **Standard product**: Energy Blue + Einheitstarif | 2026, 2027 | `https://data.strompreise-schweiz.ch/bkw/products/standard/<year>.json` |
 
 The standard product is what a household in the basic supply gets without choosing anything. It is a
-proposal (`"status": "suggested"`) until checked against the BKW price sheet. The concession fees
-depend on the municipality and are not included.
+proposal (`"status": "suggested"`) until checked against the BKW price sheet.
+
+The regional fees are the concession and energy fees of about 320 municipalities, and the energy fee
+of the canton of Jura. The concession fee for second meters is not in the product. Where BKW lists two
+fees of the same name for one municipality, both are added and `_meta.notes` names them: only the BKW
+price sheet can say whether they are variants.
 
 ## Tariffs
 
