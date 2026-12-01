@@ -424,7 +424,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 1}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 24"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 24"],
+        "capped": true
       },
       {
         "number": 15508,
@@ -432,7 +433,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15138,
@@ -440,7 +442,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15346,
@@ -448,7 +451,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-4"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15059,
@@ -456,7 +460,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-5"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13318,
@@ -467,7 +472,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15192,
@@ -475,7 +481,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-7"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15320,
@@ -483,7 +490,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-8"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15356,
@@ -491,7 +499,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-9"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15008,
@@ -499,7 +508,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-10"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11702,
@@ -507,7 +517,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-11"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15009,
@@ -515,7 +526,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-12"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"],
+        "capped": true
       },
       {
         "number": 14970,
@@ -526,7 +538,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 16654,
@@ -537,7 +550,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15144,
@@ -545,7 +559,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-16"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11878,
@@ -553,7 +568,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-17"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15238,
@@ -561,7 +577,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-18"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15498,
@@ -569,7 +586,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-19"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.014}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: auf NE 5"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: auf NE 5"],
+        "capped": true
       },
       {
         "number": 15206,
@@ -577,7 +595,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-20"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15357,
@@ -585,7 +604,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-21"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15477,
@@ -593,7 +613,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-22"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11908,
@@ -601,7 +622,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-23"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13722,
@@ -609,7 +631,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-24"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 2000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 2000"],
+        "capped": true
       },
       {
         "number": 13839,
@@ -617,7 +640,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-25"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15010,
@@ -625,7 +649,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-26"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13723,
@@ -633,7 +658,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-28"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15030,
@@ -641,7 +667,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-29"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"],
+        "capped": true
       },
       {
         "number": 15275,
@@ -649,7 +676,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-30"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13321,
@@ -660,7 +688,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13274,
@@ -671,7 +700,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15170,
@@ -679,7 +709,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-34"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13273,
@@ -690,7 +721,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15031,
@@ -698,7 +730,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-35"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15171,
@@ -706,7 +739,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-36"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15100,
@@ -714,7 +748,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-37"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15322,
@@ -722,7 +757,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-38"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13325,
@@ -733,7 +769,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15288,
@@ -741,7 +778,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-41"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15011,
@@ -749,7 +787,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-42"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15113,
@@ -757,7 +796,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-15"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15145,
@@ -765,7 +805,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-32"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"],
+        "capped": true
       },
       {
         "number": 15240,
@@ -773,7 +814,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-39"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15208,
@@ -781,7 +823,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-43"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13275,
@@ -792,7 +835,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 14965,
@@ -803,7 +847,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13328,
@@ -814,7 +859,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15210,
@@ -822,7 +868,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-47"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15082,
@@ -830,7 +877,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-48"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13329,
@@ -841,7 +889,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13277,
@@ -854,7 +903,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.028}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13330,
@@ -865,7 +915,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.014}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13331,
@@ -876,7 +927,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 16127,
@@ -887,7 +939,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13280,
@@ -898,7 +951,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15211,
@@ -906,7 +960,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-56"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13332,
@@ -917,7 +972,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13281,
@@ -928,7 +984,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15212,
@@ -936,7 +993,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-59"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16627,
@@ -947,7 +1005,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13725,
@@ -955,7 +1014,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-63"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13282,
@@ -966,7 +1026,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13283,
@@ -977,7 +1038,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0156}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15261,
@@ -985,7 +1047,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-66"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 13842,
@@ -993,7 +1056,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-67"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15049,
@@ -1001,7 +1065,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-68"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15603,
@@ -1009,7 +1074,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-69"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"],
+        "capped": true
       },
       {
         "number": 15148,
@@ -1017,7 +1083,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-61"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15260,
@@ -1025,7 +1092,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-62"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15347,
@@ -1033,7 +1101,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-70"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 500"],
+        "capped": true
       },
       {
         "number": 13284,
@@ -1044,7 +1113,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15311,
@@ -1052,7 +1122,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-72"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15241,
@@ -1060,7 +1131,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-73"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15323,
@@ -1068,7 +1140,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-74"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15101,
@@ -1076,7 +1149,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-75"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15262,
@@ -1084,7 +1158,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-76"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15673,
@@ -1092,7 +1167,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-77"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15213,
@@ -1100,7 +1176,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-78"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15043,
@@ -1108,7 +1185,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-79"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15324,
@@ -1116,7 +1194,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-80"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13336,
@@ -1127,7 +1206,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15360,
@@ -1135,7 +1215,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-82"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11986,
@@ -1143,7 +1224,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-83"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15196,
@@ -1151,7 +1233,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-84"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15102,
@@ -1159,7 +1242,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-85"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11937,
@@ -1167,7 +1251,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-86"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15626,
@@ -1178,7 +1263,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15345,
@@ -1186,7 +1272,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-88"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15197,
@@ -1194,7 +1281,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-89"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15172,
@@ -1202,7 +1290,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-90"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15139,
@@ -1210,7 +1299,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-91"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15103,
@@ -1218,7 +1308,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-92"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15104,
@@ -1226,7 +1317,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-93"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13728,
@@ -1234,7 +1326,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-94"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15290,
@@ -1242,7 +1335,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-95"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15012,
@@ -1250,7 +1344,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-96"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15361,
@@ -1258,7 +1353,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-97"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"],
+        "capped": true
       },
       {
         "number": 13339,
@@ -1269,7 +1365,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15214,
@@ -1277,7 +1374,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-99"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15149,
@@ -1285,7 +1383,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-100"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 16082,
@@ -1293,7 +1392,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-101"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"],
+        "capped": true
       },
       {
         "number": 15150,
@@ -1301,7 +1401,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-102"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15283,
@@ -1309,7 +1410,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-103"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15199,
@@ -1317,7 +1419,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-105"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15291,
@@ -1325,7 +1428,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-106"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15270,
@@ -1333,7 +1437,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-107"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 11923,
@@ -1341,7 +1446,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-104"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15152,
@@ -1349,7 +1455,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-108"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15242,
@@ -1357,7 +1464,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-109"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15063,
@@ -1365,7 +1473,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-110"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16120,
@@ -1376,7 +1485,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15624,
@@ -1387,7 +1497,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15325,
@@ -1395,7 +1506,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-114"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15326,
@@ -1403,7 +1515,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-115"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15362,
@@ -1411,7 +1524,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-116"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15064,
@@ -1419,7 +1533,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-117"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15065,
@@ -1427,7 +1542,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-118"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15175,
@@ -1435,7 +1551,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-119"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15243,
@@ -1443,7 +1560,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-120"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15364,
@@ -1451,7 +1569,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-121"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0065}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"],
+        "capped": true
       },
       {
         "number": 15327,
@@ -1459,7 +1578,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-122"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15329,
@@ -1467,7 +1587,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-124"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15330,
@@ -1475,7 +1596,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-125"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 12215,
@@ -1483,7 +1605,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-126"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15349,
@@ -1491,7 +1614,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-127"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 4000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 4000"],
+        "capped": true
       },
       {
         "number": 15174,
@@ -1499,7 +1623,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-113"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15067,
@@ -1507,7 +1632,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-123"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15365,
@@ -1515,7 +1641,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-128"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15638,
@@ -1523,7 +1650,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-129"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15245,
@@ -1531,7 +1659,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-130"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15155,
@@ -1539,7 +1668,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-131"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15040,
@@ -1547,7 +1677,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-132"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15292,
@@ -1555,7 +1686,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-133"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15244,
@@ -1563,7 +1695,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-134"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16124,
@@ -1571,7 +1704,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-135"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 12650,
@@ -1579,7 +1713,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-136"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15140,
@@ -1587,7 +1722,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-137"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 14999,
@@ -1595,7 +1731,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-138"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15293,
@@ -1603,7 +1740,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-139"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15294,
@@ -1611,7 +1749,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-140"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15176,
@@ -1619,7 +1758,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-141"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16083,
@@ -1627,7 +1767,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-142"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15032,
@@ -1635,7 +1776,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-143"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15177,
@@ -1643,7 +1785,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-145"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15142,
@@ -1651,7 +1794,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-146"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15200,
@@ -1659,7 +1803,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-147"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16672,
@@ -1667,7 +1812,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-148"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15033,
@@ -1675,7 +1821,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-144"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.019}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 14969,
@@ -1686,7 +1833,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13308,
@@ -1697,7 +1845,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15178,
@@ -1705,7 +1854,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-151"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 12626,
@@ -1713,7 +1863,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-152"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 16606,
@@ -1721,7 +1872,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-153"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0088}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15312,
@@ -1729,7 +1881,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-154"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.025}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"],
+        "capped": true
       },
       {
         "number": 15280,
@@ -1737,7 +1890,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-155"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13845,
@@ -1745,7 +1899,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-156"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15201,
@@ -1753,7 +1908,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-157"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15313,
@@ -1761,7 +1917,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-158"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 13299,
@@ -1772,7 +1929,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15157,
@@ -1780,7 +1938,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-160"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15276,
@@ -1788,7 +1947,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-161"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13303,
@@ -1799,7 +1959,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13306,
@@ -1810,7 +1971,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.012}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15215,
@@ -1818,7 +1980,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-164"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13736,
@@ -1826,7 +1989,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-166"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15106,
@@ -1834,7 +1998,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-165"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15350,
@@ -1842,7 +2007,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-167"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15475,
@@ -1850,7 +2016,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-168"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"],
+        "capped": true
       },
       {
         "number": 15052,
@@ -1858,7 +2025,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-169"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15001,
@@ -1866,7 +2034,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-170"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15053,
@@ -1874,7 +2043,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-171"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15273,
@@ -1882,7 +2052,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-172"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 13286,
@@ -1893,7 +2064,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15247,
@@ -1901,7 +2073,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-174"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13680,
@@ -1912,7 +2085,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15180,
@@ -1920,7 +2094,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-176"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 14967,
@@ -1931,7 +2106,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 16669,
@@ -1942,7 +2118,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0125}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13289,
@@ -1953,7 +2130,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15034,
@@ -1961,7 +2139,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-185"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15248,
@@ -1969,7 +2148,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-178"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15202,
@@ -1977,7 +2157,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-181"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16622,
@@ -1985,7 +2166,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-182"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.012}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15688,
@@ -1993,7 +2175,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-183"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15107,
@@ -2001,7 +2184,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-184"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 400"],
+        "capped": true
       },
       {
         "number": 13847,
@@ -2009,7 +2193,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-186"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 150"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 150"],
+        "capped": true
       },
       {
         "number": 15204,
@@ -2017,7 +2202,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-187"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16130,
@@ -2025,7 +2211,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-188"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15182,
@@ -2033,7 +2220,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-189"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15301,
@@ -2041,7 +2229,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-190"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15367,
@@ -2049,7 +2238,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-191"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15035,
@@ -2057,7 +2247,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-192"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15368,
@@ -2065,7 +2256,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-193"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15635,
@@ -2073,7 +2265,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-194"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 100000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 100000"],
+        "capped": true
       },
       {
         "number": 12502,
@@ -2081,7 +2274,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-195"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13737,
@@ -2089,7 +2283,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-196"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15191,
@@ -2097,7 +2292,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-197"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15332,
@@ -2105,7 +2301,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-198"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15183,
@@ -2113,7 +2310,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-199"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15369,
@@ -2121,7 +2319,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-200"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13709,
@@ -2129,7 +2328,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-201"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15019,
@@ -2137,7 +2337,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-202"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15184,
@@ -2145,7 +2346,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-203"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15250,
@@ -2153,7 +2355,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-204"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15089,
@@ -2161,7 +2364,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-205"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15041,
@@ -2169,7 +2373,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-206"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15662,
@@ -2177,7 +2382,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-208"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15636,
@@ -2185,7 +2391,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-209"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13290,
@@ -2196,7 +2403,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.017}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15333,
@@ -2204,7 +2412,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-211"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13347,
@@ -2215,7 +2424,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15658,
@@ -2223,7 +2433,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-207"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15003,
@@ -2231,7 +2442,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-213"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15672,
@@ -2239,7 +2451,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-214"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15231,
@@ -2247,7 +2460,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-215"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13739,
@@ -2255,7 +2469,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-216"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15221,
@@ -2263,7 +2478,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-217"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15143,
@@ -2271,7 +2487,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-218"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15020,
@@ -2279,7 +2496,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-219"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16651,
@@ -2287,7 +2505,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-220"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15482,
@@ -2295,7 +2514,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-221"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16608,
@@ -2303,7 +2523,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-222"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15222,
@@ -2311,7 +2532,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-223"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13848,
@@ -2319,7 +2541,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-224"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15022,
@@ -2327,7 +2550,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-225"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15023,
@@ -2335,7 +2559,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-226"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15093,
@@ -2343,7 +2568,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-227"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13292,
@@ -2354,7 +2580,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15185,
@@ -2362,7 +2589,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-231"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15078,
@@ -2370,7 +2598,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-235"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15370,
@@ -2378,7 +2607,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-236"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13849,
@@ -2386,7 +2616,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-228"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15314,
@@ -2394,7 +2625,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-230"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15315,
@@ -2402,7 +2634,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-232"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15304,
@@ -2410,7 +2643,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-233"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15351,
@@ -2418,7 +2652,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-234"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15284,
@@ -2426,7 +2661,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-237"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15079,
@@ -2434,7 +2670,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-238"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15024,
@@ -2442,7 +2679,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-239"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 12879,
@@ -2450,7 +2688,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-240"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15281,
@@ -2458,7 +2697,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-241"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15223,
@@ -2466,7 +2706,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-242"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 14966,
@@ -2477,7 +2718,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13316,
@@ -2488,7 +2730,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.012}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15632,
@@ -2496,7 +2739,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-245"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13293,
@@ -2507,7 +2751,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15224,
@@ -2515,7 +2760,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-247"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15163,
@@ -2523,7 +2769,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-248"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 200"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 200"],
+        "capped": true
       },
       {
         "number": 15316,
@@ -2531,7 +2778,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-249"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15225,
@@ -2539,7 +2787,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-250"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15253,
@@ -2547,7 +2796,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-251"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15254,
@@ -2555,7 +2805,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-253"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15476,
@@ -2563,7 +2814,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-254"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15025,
@@ -2571,7 +2823,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-255"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 3000"],
+        "capped": true
       },
       {
         "number": 15005,
@@ -2579,7 +2832,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-252"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: ab 20'000 kWh 1.0 Rp./kWh"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: ab 20'000 kWh 1.0 Rp./kWh"],
+        "capped": true
       },
       {
         "number": 15674,
@@ -2587,7 +2841,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-256"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15006,
@@ -2595,7 +2850,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-257"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15226,
@@ -2603,7 +2859,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-258"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15306,
@@ -2611,7 +2868,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-259"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13003,
@@ -2619,7 +2877,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-260"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 600"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 600"],
+        "capped": true
       },
       {
         "number": 15317,
@@ -2627,7 +2886,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-261"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15335,
@@ -2635,7 +2895,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-262"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15095,
@@ -2643,7 +2904,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-263"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15228,
@@ -2651,7 +2913,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-264"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13317,
@@ -2662,7 +2925,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 13295,
@@ -2673,7 +2937,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15267,
@@ -2681,7 +2946,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-267"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15277,
@@ -2689,7 +2955,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-268"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16129,
@@ -2697,7 +2964,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-269"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 600"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 600"],
+        "capped": true
       },
       {
         "number": 15036,
@@ -2705,7 +2973,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-270"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15637,
@@ -2713,7 +2982,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-271"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15255,
@@ -2721,7 +2991,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-272"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13741,
@@ -2729,7 +3000,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-273"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15256,
@@ -2737,7 +3009,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-274"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15230,
@@ -2745,7 +3018,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-276"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15338,
@@ -2753,7 +3027,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-277"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15339,
@@ -2761,7 +3036,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-279"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.028}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 10800"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 10800"],
+        "capped": true
       },
       {
         "number": 15026,
@@ -2769,7 +3045,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-280"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16128,
@@ -2777,7 +3054,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-281"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15372,
@@ -2785,7 +3063,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-278"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15307,
@@ -2793,7 +3072,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-282"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15353,
@@ -2801,7 +3081,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-283"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15109,
@@ -2809,7 +3090,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-284"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15318,
@@ -2817,7 +3099,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-285"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15319,
@@ -2825,7 +3108,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-286"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15110,
@@ -2833,7 +3117,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-287"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 14978,
@@ -2841,7 +3126,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-288"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15257,
@@ -2849,7 +3135,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-275"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15340,
@@ -2857,7 +3144,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-289"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15341,
@@ -2865,7 +3153,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-290"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15342,
@@ -2873,7 +3162,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-291"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15639,
@@ -2881,7 +3171,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-292"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15131,
@@ -2889,7 +3180,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-293"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16119,
@@ -2900,7 +3192,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15661,
@@ -2908,7 +3201,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-295"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15037,
@@ -2916,7 +3210,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-296"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13353,
@@ -2927,7 +3222,8 @@
         ],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0", "Keine Deckelung // Pas de plafond"],
+        "capped": true
       },
       {
         "number": 15111,
@@ -2935,7 +3231,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-298"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15343,
@@ -2943,7 +3240,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-299"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 13850,
@@ -2951,7 +3249,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-300"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15310,
@@ -2959,7 +3258,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-301"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15188,
@@ -2967,7 +3267,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-302"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15373,
@@ -2975,7 +3276,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-303"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15374,
@@ -2983,7 +3285,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-304"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15258,
@@ -2991,7 +3294,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-305"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15354,
@@ -2999,7 +3303,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-306"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16652,
@@ -3007,7 +3312,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-307"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15309,
@@ -3015,7 +3321,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-308"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 16596,
@@ -3023,7 +3330,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-309"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15194,
@@ -3031,7 +3339,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-310"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15377,
@@ -3039,7 +3348,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-311"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15133,
@@ -3047,7 +3357,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-312"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15205,
@@ -3055,7 +3366,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-313"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15268,
@@ -3063,7 +3375,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-314"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 0"],
+        "capped": true
       },
       {
         "number": 15038,
@@ -3071,7 +3384,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-315"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15189,
@@ -3079,7 +3393,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-316"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15259,
@@ -3087,7 +3402,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-317"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15081,
@@ -3095,7 +3411,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-318"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15355,
@@ -3103,7 +3420,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-319"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15135,
@@ -3111,7 +3429,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-321"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15039,
@@ -3119,7 +3438,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-322"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13743,
@@ -3127,7 +3447,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-323"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.006}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: -"],
+        "capped": true
       },
       {
         "number": 15278,
@@ -3135,7 +3456,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-324"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 13851,
@@ -3143,7 +3465,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-325"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       },
       {
         "number": 15190,
@@ -3151,7 +3474,8 @@
         "tariffs": ["regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-320"],
         "fixed": [],
         "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"]
+        "comments": ["Deckelung in CHF/a // Plafond en CHF/an: 300"],
+        "capped": true
       }
     ]
   },
@@ -3272,6 +3596,8 @@
     "tariffs": "tariffs/2027.json",
     "days": null,
     "notes": [
+      "324 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+      "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
       "Courchapoix (13277): 2 tariffs named Konzessionsabgabe/Redevance de concession are added up (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-50, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-51), check that they are not variants",
       "Courchapoix (13277): 2 tariffs named Redevance de Redevance énergie/Energieabgabe are added up (regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-12, regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-13), check that they are not variants",
       "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"

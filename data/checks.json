@@ -4,7 +4,7 @@
   "slug": "bkw",
   "summary": {
     "errors": 0,
-    "warnings": 15,
+    "warnings": 22,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -138,6 +138,29 @@
         }
       ],
       "issues": [
+        {
+          "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429",
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5",
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "capped_regional_fee",
+          "message": "1004 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 512 more"
+        },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
@@ -334,6 +357,23 @@
       "issues": [
         {
           "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429",
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "implausible_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+        },
+        {
+          "severity": "warning",
+          "code": "capped_regional_fee",
+          "message": "947 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 517 more"
+        },
+        {
+          "severity": "warning",
           "code": "indistinguishable_tariffs",
           "message": "323 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 5 /   / 2027-01-01"
         },
@@ -511,6 +551,8 @@
       "days": 0,
       "incomplete": [],
       "notes": [
+        "321 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
         "Aeschi (SO) (15508): 2 tariffs named Konzessionsabgabe/Redevance de concession are added up (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3), check that they are not variants",
         "Alle (13318): 2 tariffs named Redevance de concession/Konzessionsabgabe are added up (regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-2, regional-fees-redevance-de-concession-konzessionsabgabe-ne7-dbc6ab), check that they are not variants",
         "Bourrignon (13274): 2 tariffs named Redevance de concession/Konzessionsabgabe are added up (regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-10, regional-fees-redevance-de-concession-konzessionsabgabe-ne7-dbc6ab-3), check that they are not variants",
@@ -545,6 +587,8 @@
       "days": 0,
       "incomplete": [],
       "notes": [
+        "324 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
         "Courchapoix (13277): 2 tariffs named Konzessionsabgabe/Redevance de concession are added up (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-50, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-51), check that they are not variants",
         "Courchapoix (13277): 2 tariffs named Redevance de Redevance énergie/Energieabgabe are added up (regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-12, regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-13), check that they are not variants",
         "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"
