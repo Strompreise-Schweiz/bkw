@@ -20,13 +20,11 @@
         }
       },
       "regionalFees": {
-        "tariffNames": [
-          "Konzessionsabgabe/Redevance de concession",
-          "Redevance de concession/Konzessionsabgabe",
-          "Redevance de Redevance énergie/Energieabgabe",
-          "Redevance énergétique Jura // Kantonale Energieabgabe Jura"
+        "optional": [
+          "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5",
+          "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-dbc6ab"
         ],
-        "note": "The concession fee for second meters (Konzessionsabgabe für Zweitzähler) is left out: a household has one meter. The Jura energy fee is listed under JU and applies only in the canton of Jura."
+        "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5) and, in some municipalities, under the name of the concession fee with the comment Konzessionsabgabe für Zweitzähler (dbc6ab). A household has one meter, so they are optional. The Jura energy fee is listed under JU and applies only in the canton of Jura."
       }
     }
   ]

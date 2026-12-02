@@ -29,7 +29,9 @@ Everything is listed in `https://data.strompreise-schweiz.ch/bkw/index.json`.
 Start here. A product is what a customer pays, excluding VAT. `total` holds energy, grid and metering:
 `total.fixed` the prices per month, `total.windows` the prices per kWh by time of day. The regional
 fees depend on where the customer lives and come on top: `regionalFees.cantons` and
-`regionalFees.municipalities`, add the entry of your canton and of your municipality.
+`regionalFees.municipalities` list the entries of your canton and of your municipality as published.
+Entries with different names are different fees and add up; entries with the same name are variants,
+pay one. `optional` marks what a household usually does not pay.
 
 | Product | Years | Stable URL |
 |---|---|---|
