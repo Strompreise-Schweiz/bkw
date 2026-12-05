@@ -109,9 +109,9 @@
         "id": "feed-in",
         "url": "https://api.bkw.ch/api/dyntariffs/v1/tariffs",
         "enabled": true,
-        "days": 93,
+        "days": 94,
         "first": "2026-08-26",
-        "last": "2026-12-05"
+        "last": "2026-12-06"
       }
     ]
   },
@@ -445,7 +445,7 @@
       "tariffs": [
         "2027/grid-sonne-scheint-plein-soleil-ne7"
       ],
-      "days": 93,
+      "days": 94,
       "incomplete": [],
       "withoutTariff": [
         "2026-08-26",
@@ -540,7 +540,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ]
     }
   ],
