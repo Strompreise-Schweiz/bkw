@@ -3,7 +3,6 @@
   "id": "standard",
   "name": "Energy Blue + Einheitstarif // Tarif unique",
   "year": 2027,
-  "status": "suggested",
   "default": true,
   "note": "Electricity and grid are the tariffs BKW marks with standardBasegroup. Metering and fees are proposed, not yet checked against the price sheet.",
   "dsoName": "BKW Energie AG",
@@ -588,7 +587,8 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: 24",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 1}],
-            "capped": true
+            "capped": true,
+            "implausible": true
           }
         ]
       },
@@ -2017,8 +2017,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -2545,8 +2544,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
           }
         ]
       },
@@ -3479,8 +3477,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -3561,8 +3558,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -3575,8 +3571,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -3589,8 +3584,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.0088}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.0088}]
           }
         ]
       },
@@ -3831,8 +3825,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -3979,8 +3972,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -4555,8 +4547,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -5687,8 +5678,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.0075}]
           }
         ]
       },
@@ -6007,8 +5997,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -6537,8 +6526,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -6979,8 +6967,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.006}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.006}]
           }
         ]
       },
@@ -7165,18 +7152,18 @@
     }
   },
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2027.json",
     "days": null,
     "notes": [
-      "324 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
-      "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
+      "311 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+      "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): do not add it to a total",
       "Courchapoix (13277): 2 tariffs named Konzessionsabgabe/Redevance de concession (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-50, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-51), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "Courchapoix (13277): 2 tariffs named Redevance de Redevance énergie/Energieabgabe (regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-12, regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-13), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"

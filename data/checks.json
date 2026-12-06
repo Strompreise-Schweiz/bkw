@@ -4,7 +4,7 @@
   "slug": "bkw",
   "summary": {
     "errors": 0,
-    "warnings": 22,
+    "warnings": 29,
     "accepted": 0,
     "incompleteDays": 0
   },
@@ -109,9 +109,9 @@
         "id": "feed-in",
         "url": "https://api.bkw.ch/api/dyntariffs/v1/tariffs",
         "enabled": true,
-        "days": 94,
+        "days": 95,
         "first": "2026-08-26",
-        "last": "2026-12-06"
+        "last": "2026-12-07"
       }
     ]
   },
@@ -142,69 +142,121 @@
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429",
-          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Adelboden (15137)",
+            "price": 1
+          },
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
         },
         {
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
-          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Adelboden (15137)",
+            "price": 1
+          },
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
         },
         {
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5",
-          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Adelboden (15137)",
+            "price": 1
+          },
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe für Zweitzähler // Redevance de concession pour compteurs secondaires"
+        },
+        {
+          "severity": "warning",
+          "code": "ambiguous_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429-2",
+          "params": {
+            "place": "Aeschi (SO) (15508)",
+            "count": 2
+          },
+          "message": "Aeschi (SO) (15508): 2 entries of Konzessionsabgabe/Redevance de concession at level 5 differ only in the price: which one applies?",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
+        },
+        {
+          "severity": "warning",
+          "code": "ambiguous_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2",
+          "params": {
+            "place": "Aeschi (SO) (15508)",
+            "count": 2
+          },
+          "message": "Aeschi (SO) (15508): 2 entries of Konzessionsabgabe/Redevance de concession at level 7 differ only in the price: which one applies?",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
         },
         {
           "severity": "warning",
           "code": "capped_regional_fee",
-          "message": "1004 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 512 more"
+          "message": "822 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 448 more",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "275 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 5 /   / 2026-01-01"
+          "message": "275 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 5 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "278 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 7 /   / 2026-01-01"
+          "message": "278 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 7 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "247 tariffs share regional_fees / Konzessionsabgabe für Zweitzähler // Redevance de concession pour compteurs secondaires / 7 /   / 2026-01-01"
+          "message": "247 tariffs share regional_fees / Konzessionsabgabe für Zweitzähler // Redevance de concession pour compteurs secondaires / 7 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 3 /   / 2026-01-01"
+          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 3 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "24 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 3 /   / 2026-01-01"
+          "message": "24 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 3 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 5 /   / 2026-01-01"
+          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 5 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "44 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 5 /   / 2026-01-01"
+          "message": "44 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 5 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 7 /   / 2026-01-01"
+          "message": "24 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 7 /   / 2026-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "64 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 7 /   / 2026-01-01"
+          "message": "64 tariffs share regional_fees / Redevance de concession/Konzessionsabgabe / 7 /   / 2026-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [
@@ -216,6 +268,13 @@
           "customerVoltageLevel": 5,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -226,6 +285,13 @@
           "customerVoltageLevel": 5,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -236,6 +302,13 @@
           "customerVoltageLevel": 5,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -246,6 +319,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -256,6 +336,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -266,6 +353,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -276,6 +370,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -286,6 +387,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         },
         {
@@ -296,6 +404,13 @@
           "customerVoltageLevel": 7,
           "problems": [
             "prices/municipalityTaxes/0/municipalityNumber: must be integer, is \"#N/A\""
+          ],
+          "issues": [
+            {
+              "code": "schema",
+              "path": "prices/municipalityTaxes/0/municipalityNumber",
+              "value": "\"#N/A\""
+            }
           ]
         }
       ],
@@ -359,48 +474,127 @@
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429",
-          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Adelboden (15137)",
+            "price": 1
+          },
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
         },
         {
           "severity": "warning",
           "code": "implausible_regional_fee",
           "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
-          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total"
+          "params": {
+            "place": "Adelboden (15137)",
+            "price": 1
+          },
+          "message": "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source, a customer would pay this on top of the total",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
+        },
+        {
+          "severity": "warning",
+          "code": "duplicate_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne5-ca5429-50",
+          "params": {
+            "place": "Courchapoix (13277)",
+            "count": 2
+          },
+          "message": "Courchapoix (13277): 2 entries of Konzessionsabgabe/Redevance de concession at level 5 are the same",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
+        },
+        {
+          "severity": "warning",
+          "code": "duplicate_regional_fee",
+          "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-50",
+          "params": {
+            "place": "Courchapoix (13277)",
+            "count": 2
+          },
+          "message": "Courchapoix (13277): 2 entries of Konzessionsabgabe/Redevance de concession at level 7 are the same",
+          "owner": "utility",
+          "tariffName": "Konzessionsabgabe/Redevance de concession"
+        },
+        {
+          "severity": "warning",
+          "code": "duplicate_regional_fee",
+          "tariff": "regional-fees-redevance-de-redevance-energie-energieabgabe-ne3-ca5429-12",
+          "params": {
+            "place": "Courchapoix (13277)",
+            "count": 2
+          },
+          "message": "Courchapoix (13277): 2 entries of Redevance de Redevance énergie/Energieabgabe at level 3 are the same",
+          "owner": "utility",
+          "tariffName": "Redevance de Redevance énergie/Energieabgabe"
+        },
+        {
+          "severity": "warning",
+          "code": "duplicate_regional_fee",
+          "tariff": "regional-fees-redevance-de-redevance-energie-energieabgabe-ne5-ca5429-12",
+          "params": {
+            "place": "Courchapoix (13277)",
+            "count": 2
+          },
+          "message": "Courchapoix (13277): 2 entries of Redevance de Redevance énergie/Energieabgabe at level 5 are the same",
+          "owner": "utility",
+          "tariffName": "Redevance de Redevance énergie/Energieabgabe"
+        },
+        {
+          "severity": "warning",
+          "code": "duplicate_regional_fee",
+          "tariff": "regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-12",
+          "params": {
+            "place": "Courchapoix (13277)",
+            "count": 2
+          },
+          "message": "Courchapoix (13277): 2 entries of Redevance de Redevance énergie/Energieabgabe at level 7 are the same",
+          "owner": "utility",
+          "tariffName": "Redevance de Redevance énergie/Energieabgabe"
         },
         {
           "severity": "warning",
           "code": "capped_regional_fee",
-          "message": "947 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 517 more"
+          "message": "923 cantonal or municipal fees state a cap in their comment, which VSE cannot express, so the price per kWh applies only up to it: Adelboden (15137) \"Deckelung in CHF/a // Plafond en CHF/an: 24\"; Aeschi (SO) (15508) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; Aeschi bei Spiez (15138) \"Deckelung in CHF/a // Plafond en CHF/an: 300\"; and 504 more",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "323 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 5 /   / 2027-01-01"
+          "message": "323 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 5 /   / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "325 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 7 /   / 2027-01-01"
+          "message": "325 tariffs share regional_fees / Konzessionsabgabe/Redevance de concession / 7 /   / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "155 tariffs share regional_fees / Konzessionsabgabe für Zweitzähler // Redevance de concession pour compteurs secondaires / 7 /   / 2027-01-01"
+          "message": "155 tariffs share regional_fees / Konzessionsabgabe für Zweitzähler // Redevance de concession pour compteurs secondaires / 7 /   / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 3 /   / 2027-01-01"
+          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 3 /   / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 5 /   / 2027-01-01"
+          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 5 /   / 2027-01-01",
+          "owner": "none"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 7 /   / 2027-01-01"
+          "message": "48 tariffs share regional_fees / Redevance de Redevance énergie/Energieabgabe / 7 /   / 2027-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -445,7 +639,7 @@
       "tariffs": [
         "2027/grid-sonne-scheint-plein-soleil-ne7"
       ],
-      "days": 94,
+      "days": 95,
       "incomplete": [],
       "withoutTariff": [
         "2026-08-26",
@@ -541,7 +735,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ]
     }
   ],
@@ -550,14 +745,13 @@
       "id": "standard",
       "year": 2026,
       "default": true,
-      "status": "suggested",
       "missing": [],
       "dynamic": [],
       "days": 0,
       "incomplete": [],
       "notes": [
-        "321 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
-        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
+        "281 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): do not add it to a total",
         "Aeschi (SO) (15508): 2 tariffs named Konzessionsabgabe/Redevance de concession (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"
       ]
@@ -566,14 +760,13 @@
       "id": "standard",
       "year": 2027,
       "default": true,
-      "status": "suggested",
       "missing": [],
       "dynamic": [],
       "days": 0,
       "incomplete": [],
       "notes": [
-        "324 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
-        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
+        "311 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+        "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): do not add it to a total",
         "Courchapoix (13277): 2 tariffs named Konzessionsabgabe/Redevance de concession (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-50, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-51), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "Courchapoix (13277): 2 tariffs named Redevance de Redevance énergie/Energieabgabe (regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-12, regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-13), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"

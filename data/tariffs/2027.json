@@ -3,11 +3,11 @@
   "dsoName": "BKW Energie AG",
   "dsoNumber": 10222012345,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2027,
@@ -35084,8 +35084,7 @@
           "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5"
         ],
         "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5). A household has one meter, so they are optional. The Jura energy fee is listed under JU and applies only in the canton of Jura."
-      },
-      "status": "suggested"
+      }
     }
   ]
 }

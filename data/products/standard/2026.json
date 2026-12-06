@@ -3,7 +3,6 @@
   "id": "standard",
   "name": "Energy Blue + Einheitstarif // Tarif unique",
   "year": 2026,
-  "status": "suggested",
   "default": true,
   "note": "Electricity and grid are the tariffs BKW marks with standardBasegroup. Metering and fees are proposed, not yet checked against the price sheet.",
   "dsoName": "BKW Energie AG",
@@ -675,6 +674,7 @@
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 1}],
             "capped": true,
+            "implausible": true,
             "optional": true
           },
           {
@@ -683,7 +683,8 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: 24",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 1}],
-            "capped": true
+            "capped": true,
+            "implausible": true
           }
         ]
       },
@@ -948,16 +949,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -970,16 +969,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-3",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1032,7 +1029,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-            "capped": true,
             "optional": true
           },
           {
@@ -1040,8 +1036,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.02}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.02}]
           }
         ]
       },
@@ -1278,16 +1273,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-4",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1468,16 +1461,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-5",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1634,16 +1625,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-6",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1656,16 +1645,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-7",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1678,16 +1665,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-9",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1772,16 +1757,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-12",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.006}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.006}]
           }
         ]
       },
@@ -1842,16 +1825,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-16",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -1864,16 +1845,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-17",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
           }
         ]
       },
@@ -1910,16 +1889,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-18",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -2018,16 +1995,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-22",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -2272,7 +2247,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true,
             "optional": true
           },
           {
@@ -2280,8 +2254,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -2562,16 +2535,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-25",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -2728,8 +2699,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -2814,16 +2784,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-27",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -2862,7 +2830,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-            "capped": true,
             "optional": true
           },
           {
@@ -2870,8 +2837,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
           }
         ]
       },
@@ -3114,16 +3080,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-29",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -3136,16 +3100,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-31",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -3954,8 +3916,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -4016,16 +3977,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-32",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -4040,7 +3999,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true,
             "optional": true
           },
           {
@@ -4048,8 +4006,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -4062,8 +4019,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -4078,7 +4034,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.0088}],
-            "capped": true,
             "optional": true
           },
           {
@@ -4086,8 +4041,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.0088}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.0088}]
           }
         ]
       },
@@ -4340,8 +4294,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -4500,7 +4453,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true,
             "optional": true
           },
           {
@@ -4508,8 +4460,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -4570,16 +4521,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.009}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.009}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-35",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.006}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.006}]
           }
         ]
       },
@@ -4762,7 +4711,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true,
             "optional": true
           },
           {
@@ -4770,8 +4718,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -5148,8 +5095,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -5368,16 +5314,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-38",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -6128,16 +6072,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.005}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.005}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-39",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -6174,16 +6116,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-40",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -6438,7 +6378,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-            "capped": true,
             "optional": true
           },
           {
@@ -6446,8 +6385,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.0075}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.0075}]
           }
         ]
       },
@@ -6642,16 +6580,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-41",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -6808,8 +6744,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.01}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.01}]
           }
         ]
       },
@@ -7302,16 +7237,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-42",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -7372,16 +7305,14 @@
             "name": "Redevance de Redevance énergie/Energieabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: None",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.008}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.008}]
           },
           {
             "tariff": "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-43",
             "name": "Redevance de concession/Konzessionsabgabe",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
           }
         ]
       },
@@ -7420,7 +7351,6 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true,
             "optional": true
           },
           {
@@ -7428,8 +7358,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.015}]
           }
         ]
       },
@@ -7950,8 +7879,7 @@
             "name": "Konzessionsabgabe/Redevance de concession",
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: -",
             "fixed": [],
-            "energy": [{"unit": "CHF_kWh", "value": 0.006}],
-            "capped": true
+            "energy": [{"unit": "CHF_kWh", "value": 0.006}]
           }
         ]
       },
@@ -8136,18 +8064,18 @@
     }
   },
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",
     "days": null,
     "notes": [
-      "321 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
-      "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): check the source before adding it",
+      "281 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
+      "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): do not add it to a total",
       "Aeschi (SO) (15508): 2 tariffs named Konzessionsabgabe/Redevance de concession (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"
     ]
