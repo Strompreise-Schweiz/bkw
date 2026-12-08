@@ -21,29 +21,19 @@ Everything is listed in `https://data.strompreise-schweiz.ch/bkw/index.json`.
 | `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of BKW, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
-| `data/products/` | what a customer pays: every component and the total | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
 
 ## What a household pays
 
-Start here. A product is what a customer pays, excluding VAT. `total` holds energy, grid and metering:
-`total.fixed` the prices per month, `total.windows` the prices per kWh by time of day. The regional
-fees depend on where the customer lives and come on top: `regionalFees.cantons` and
-`regionalFees.municipalities` list the entries of your canton and of your municipality as published.
-Entries with different names are different fees and add up; entries with the same name are variants,
-pay one. `optional` marks what a household usually does not pay.
+Start with `basicSupply` in `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>.json`. It names the
+tariffs of a household in the basic supply: electricity, grid, metering and regional fees. Nothing is
+summed. A household pays these tariffs, with every fee entry for its canton and its municipality.
+`from` says who states it: `utility` is the mark `standardBasegroup`, `project` is this project.
 
-| Product | Years | Stable URL |
-|---|---|---|
-| **Standard product**: Energy Blue + Einheitstarif | 2026, 2027 | `https://data.strompreise-schweiz.ch/bkw/products/standard/<year>.json` |
-
-The standard product is what a household in the basic supply gets without choosing anything. It is a
-proposal (`"status": "suggested"`) until checked against the BKW price sheet.
+The basic supply is Energy Blue + Einheitstarif, in 2026 and 2027.
 
 The regional fees are the concession and energy fees of about 320 municipalities, and the energy fee
-of the canton of Jura. The concession fee for second meters is not in the product. Where BKW lists two
-fees of the same name for one municipality, both are added and `_meta.notes` names them: only the BKW
-price sheet can say whether they are variants.
+of the canton of Jura. The fees for second meters are not in `basicSupply`.
 
 ## Tariffs
 
@@ -54,8 +44,8 @@ price sheet can say whether they are variants.
 | Day prices of a dynamic tariff, today and tomorrow | `https://data.strompreise-schweiz.ch/bkw/tariffs/current/<tariff>.json` |
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>/<tariff>/<date>.json` |
 
-The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`, `products`
-and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
+The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`, `basicSupply`,
+`products` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
 its day prices. These are an addition to the yearly file: `tariffs/2026/<tariff>/` holds the days of
 the tariff `<tariff>` in `tariffs/2026.json`.
 
