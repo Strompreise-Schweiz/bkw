@@ -698,7 +698,8 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: 300",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.011}],
-            "capped": true
+            "capped": true,
+            "optional": true
           },
           {
             "tariff": "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3",
@@ -706,7 +707,8 @@
             "comment": "Deckelung in CHF/a // Plafond en CHF/an: 300",
             "fixed": [],
             "energy": [{"unit": "CHF_kWh", "value": 0.015}],
-            "capped": true
+            "capped": true,
+            "optional": true
           }
         ]
       },
@@ -8068,7 +8070,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.2.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",
@@ -8076,7 +8078,6 @@
     "notes": [
       "281 locations have a cap in the comments of the utility (capped: true), which VSE cannot express: the price per kWh applies only up to the cap",
       "Adelboden (15137): 1 CHF/kWh, regional fees are 0 to about 0.08 CHF/kWh (comment: Deckelung in CHF/a // Plafond en CHF/an: 24): do not add it to a total",
-      "Aeschi (SO) (15508): 2 tariffs named Konzessionsabgabe/Redevance de concession (regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2, regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-3), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
       "grid-einheitstarif-tarif-unique-ne7: reactive power is not included"
     ]
   }
