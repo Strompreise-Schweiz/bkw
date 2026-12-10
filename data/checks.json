@@ -444,22 +444,15 @@
           ]
         }
       ],
-      "basicSupply": {
-        "name": "Energy Blue + Einheitstarif // Tarif unique",
-        "electricity": {
-          "tariff": "electricity-energy-blue",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-einheitstarif-tarif-unique-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-niederspannung-ohne-wandlermessung-basse-tension-sans-mesure-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energy Blue + Einheitstarif // Tarif unique",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energy-blue",
+          "grid": "grid-einheitstarif-tarif-unique-ne7",
+          "metering": "metering-niederspannung-ohne-wandlermessung-basse-tension-sans-mesure-ne7",
+          "regionalFees": [
             "regional-fees-redevance-energetique-jura-kantonale-energieabgabe-jura-ne7",
             "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
             "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-4",
@@ -806,9 +799,13 @@
             "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-43",
             "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-ca5429-44"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ],
+          "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5) and, in some municipalities, under the name of the concession fee with the comment Konzessionsabgabe für Zweitzähler (dbc6ab). A household has one meter, so they are excluded. The Jura energy fee is listed under JU and applies only in the canton of Jura."
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -993,22 +990,15 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "name": "Energy Blue + Einheitstarif // Tarif unique",
-        "electricity": {
-          "tariff": "electricity-energy-blue",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-einheitstarif-tarif-unique-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-niederspannung-ohne-wandlermessung-basse-tension-sans-mesure-ne7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "Energy Blue + Einheitstarif // Tarif unique",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-energy-blue",
+          "grid": "grid-einheitstarif-tarif-unique-ne7",
+          "metering": "metering-niederspannung-ohne-wandlermessung-basse-tension-sans-mesure-ne7",
+          "regionalFees": [
             "regional-fees-redevance-energetique-jura-kantonale-energieabgabe-jura-ne7",
             "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429",
             "regional-fees-konzessionsabgabe-redevance-de-concession-ne7-ca5429-2",
@@ -1382,9 +1372,13 @@
             "regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-47",
             "regional-fees-redevance-de-redevance-energie-energieabgabe-ne7-ca5429-48"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ],
+          "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5). A household has one meter, so they are excluded. The Jura energy fee is listed under JU and applies only in the canton of Jura."
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
