@@ -18,22 +18,31 @@ Everything is listed in `https://data.strompreise-schweiz.ch/bkw/index.json`.
 | Folder | Holds | Changed by |
 |---|---|---|
 | [`config/source.json`](config/source.json) | where the data comes from | a person |
-| `curation/<year>.json` | corrections and products, each with a reason | a person |
+| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
 | `data/sources/` | the files of BKW, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
 
-## What a household pays
+## Customer groups
 
-Start with `basicSupply` in `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>.json`. It names the
-tariffs of a household in the basic supply: electricity, grid, metering and regional fees. Nothing is
-summed. A household pays these tariffs, with every fee entry for its canton and its municipality.
-`from` says who states it: `utility` is the mark `standardBasegroup`, `project` is this project.
-
-The basic supply is Energy Blue + Einheitstarif, in 2026 and 2027.
+`customerGroups` in `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>.json` says which tariffs
+belong together. `standard` is the basic supply of a household: the electricity and grid tariff the
+utility marks with `standardBasegroup`, the usual metering tariff and the regional fees. Only ids,
+nothing is summed. A customer of a group pays electricity + grid + metering + every entry of its
+`regionalFees` tariffs for their canton and municipality. `derived` names what was read from the names
+of the tariffs.
 
 The regional fees are the concession and energy fees of about 320 municipalities, and the energy fee
-of the canton of Jura. The fees for second meters are not in `basicSupply`.
+of the canton of Jura. The group `standard` excludes the fees for second meters.
+
+## Fixing the data
+
+1. [`data/checks.json`](data/checks.json) lists what is wrong, per year. `owner` says who has to act:
+   `utility` (wrong in the file of the utility), `project` (curation or configuration here) or `none`.
+2. Fix it in `curation/<year>.json`, each change with a `reason`. The
+   [table in tariff-core](https://github.com/Strompreise-Schweiz/tariff-core#what-a-person-does) says
+   which entry fixes what.
+3. Push. "Update tariffs" rebuilds `data/`. The file of the utility stays unchanged in `data/sources/`.
 
 ## Tariffs
 
@@ -44,8 +53,8 @@ of the canton of Jura. The fees for second meters are not in `basicSupply`.
 | Day prices of a dynamic tariff, today and tomorrow | `https://data.strompreise-schweiz.ch/bkw/tariffs/current/<tariff>.json` |
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>/<tariff>/<date>.json` |
 
-The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`, `basicSupply`,
-`products` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
+The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`,
+`customerGroups` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
 its day prices. These are an addition to the yearly file: `tariffs/2026/<tariff>/` holds the days of
 the tariff `<tariff>` in `tariffs/2026.json`.
 

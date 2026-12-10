@@ -1,31 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/curation/v1.schema.json",
   "year": 2026,
-  "products": [
+  "customerGroups": [
     {
       "id": "standard",
-      "name": "Energy Blue + Einheitstarif // Tarif unique",
-      "default": true,
-      "note": "Electricity and grid are the tariffs BKW marks with standardBasegroup. Metering and fees are proposed, not yet checked against the price sheet.",
-      "components": {
-        "electricity": "electricity-energy-blue",
-        "grid": "grid-einheitstarif-tarif-unique-ne7",
-        "metering": {
-          "tariff": "metering-niederspannung-ohne-wandlermessung-basse-tension-sans-mesure-ne7",
-          "options": [
-            "metering-niederspannung-mit-wandlermessung-basse-tension-avec-mesure-ne7",
-            "metering-virtuelle-messstelle-mesure-virtuelle-ne7"
-          ],
-          "howToFind": "Depends on the connection. Metering without transformer is the usual case for a household."
-        }
-      },
-      "regionalFees": {
-        "optional": [
-          "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5",
-          "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-dbc6ab"
-        ],
-        "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5) and, in some municipalities, under the name of the concession fee with the comment Konzessionsabgabe für Zweitzähler (dbc6ab). A household has one meter, so they are optional. The Jura energy fee is listed under JU and applies only in the canton of Jura."
-      }
+      "excludeRegionalFees": [
+        "regional-fees-konzessionsabgabe-fur-zweitzahler-redevance-de-concession-po-ne7-a78bd5",
+        "regional-fees-redevance-de-concession-konzessionsabgabe-ne7-dbc6ab"
+      ],
+      "note": "BKW publishes fees for second meters as Konzessionsabgabe für Zweitzähler (a78bd5) and, in some municipalities, under the name of the concession fee with the comment Konzessionsabgabe für Zweitzähler (dbc6ab). A household has one meter, so they are excluded. The Jura energy fee is listed under JU and applies only in the canton of Jura."
     }
   ]
 }
