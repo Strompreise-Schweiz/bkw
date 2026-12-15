@@ -444,7 +444,7 @@
           ]
         }
       ],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "Energy Blue + Einheitstarif // Tarif unique",
@@ -990,7 +990,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "Energy Blue + Einheitstarif // Tarif unique",

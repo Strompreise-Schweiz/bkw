@@ -18,22 +18,22 @@ Everything is listed in `https://data.strompreise-schweiz.ch/bkw/index.json`.
 | Folder | Holds | Changed by |
 |---|---|---|
 | [`config/source.json`](config/source.json) | where the data comes from | a person |
-| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
+| `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of BKW, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected, with the day prices of the dynamic tariffs | GitHub Actions |
 | [`data/checks.json`](data/checks.json) | what is wrong with all of the above | GitHub Actions |
 
-## Customer groups
+## Products
 
-`customerGroups` in `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>.json` says which tariffs
+`products` in `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>.json` says which tariffs
 belong together. `standard` is the basic supply of a household: the electricity and grid tariff the
 utility marks with `standardBasegroup`, the usual metering tariff and the regional fees. Only ids,
-nothing is summed. A customer of a group pays electricity + grid + metering + every entry of its
+nothing is summed. A customer of a product pays electricity + grid + metering + every entry of its
 `regionalFees` tariffs for their canton and municipality. `derived` names what was read from the names
 of the tariffs.
 
 The regional fees are the concession and energy fees of about 320 municipalities, and the energy fee
-of the canton of Jura. The group `standard` excludes the fees for second meters.
+of the canton of Jura. The product `standard` excludes the fees for second meters.
 
 ## Fixing the data
 
@@ -54,7 +54,7 @@ of the canton of Jura. The group `standard` excludes the fees for second meters.
 | Day prices of a dynamic tariff, one day | `https://data.strompreise-schweiz.ch/bkw/tariffs/<year>/<tariff>/<date>.json` |
 
 The yearly file is the VSE format (OpenAPI 1.0.1) with additional fields: `tariffs[].id`,
-`customerGroups` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
+`products` and `_meta` (sources, repairs and corrections). For a dynamic tariff, `prices.dynamic.url` points to
 its day prices. These are an addition to the yearly file: `tariffs/2026/<tariff>/` holds the days of
 the tariff `<tariff>` in `tariffs/2026.json`.
 
