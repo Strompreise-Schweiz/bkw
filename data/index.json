@@ -24,13 +24,13 @@
       "tariffs": [
         "grid-sonne-scheint-plein-soleil-ne7"
       ],
-      "days": 6,
+      "days": 7,
       "window_days": 30,
       "usual_lead_minutes": 420,
       "latest_lead_minutes": 420,
       "last": {
-        "date": "2026-12-17",
-        "published_at": "2026-12-16T16:00:00+00:00",
+        "date": "2026-12-18",
+        "published_at": "2026-12-17T16:00:00+00:00",
         "basis": "utility",
         "lead_minutes": 420
       },

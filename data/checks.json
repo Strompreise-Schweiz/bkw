@@ -113,12 +113,12 @@
         "id": "feed-in",
         "url": "https://api.bkw.ch/api/dyntariffs/v1/tariffs",
         "enabled": true,
-        "days": 105,
+        "days": 106,
         "first": "2026-08-26",
-        "last": "2026-12-17",
+        "last": "2026-12-18",
         "smartgridready": {
           "v1": {
-            "valid": 105,
+            "valid": 106,
             "invalid": 0,
             "latest": {
               "valid": true,
@@ -128,7 +128,7 @@
           },
           "v2": {
             "valid": 0,
-            "invalid": 105,
+            "invalid": 106,
             "latest": {
               "valid": false,
               "errors": 96,
@@ -1420,7 +1420,7 @@
       "tariffs": [
         "2027/grid-sonne-scheint-plein-soleil-ne7"
       ],
-      "days": 105,
+      "days": 106,
       "incomplete": [],
       "notes": [],
       "withoutTariff": [
@@ -1528,7 +1528,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     }
   ]
