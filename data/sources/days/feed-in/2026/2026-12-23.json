@@ -1,0 +1,965 @@
+{
+  "publication_timestamp": "2026-12-22T16:00:00+00:00",
+  "prices": [
+    {
+      "start_timestamp": "2026-12-22T23:00:00+00:00",
+      "end_timestamp": "2026-12-22T23:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.17449761000000003
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-22T23:15:00+00:00",
+      "end_timestamp": "2026-12-22T23:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.165499353
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-22T23:30:00+00:00",
+      "end_timestamp": "2026-12-22T23:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158150622
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-22T23:45:00+00:00",
+      "end_timestamp": "2026-12-23T00:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.153480054
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T00:00:00+00:00",
+      "end_timestamp": "2026-12-23T00:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16207982999999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T00:15:00+00:00",
+      "end_timestamp": "2026-12-23T00:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158020884
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T00:30:00+00:00",
+      "end_timestamp": "2026-12-23T00:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15430481699999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T00:45:00+00:00",
+      "end_timestamp": "2026-12-23T01:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15216413999999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T01:00:00+00:00",
+      "end_timestamp": "2026-12-23T01:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.156250887
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T01:15:00+00:00",
+      "end_timestamp": "2026-12-23T01:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.154332618
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T01:30:00+00:00",
+      "end_timestamp": "2026-12-23T01:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.152488485
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T01:45:00+00:00",
+      "end_timestamp": "2026-12-23T02:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.14975472
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T02:00:00+00:00",
+      "end_timestamp": "2026-12-23T02:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.153813666
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T02:15:00+00:00",
+      "end_timestamp": "2026-12-23T02:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.152488485
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T02:30:00+00:00",
+      "end_timestamp": "2026-12-23T02:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15227534399999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T02:45:00+00:00",
+      "end_timestamp": "2026-12-23T03:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.152386548
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T03:00:00+00:00",
+      "end_timestamp": "2026-12-23T03:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.152840631
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T03:15:00+00:00",
+      "end_timestamp": "2026-12-23T03:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.153044505
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T03:30:00+00:00",
+      "end_timestamp": "2026-12-23T03:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.152840631
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T03:45:00+00:00",
+      "end_timestamp": "2026-12-23T04:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.155852406
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T04:00:00+00:00",
+      "end_timestamp": "2026-12-23T04:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.146390799
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T04:15:00+00:00",
+      "end_timestamp": "2026-12-23T04:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.150977964
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T04:30:00+00:00",
+      "end_timestamp": "2026-12-23T04:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158725176
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T04:45:00+00:00",
+      "end_timestamp": "2026-12-23T05:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.168464793
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T05:00:00+00:00",
+      "end_timestamp": "2026-12-23T05:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15335958300000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T05:15:00+00:00",
+      "end_timestamp": "2026-12-23T05:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16589783400000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T05:30:00+00:00",
+      "end_timestamp": "2026-12-23T05:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.17657341799999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T05:45:00+00:00",
+      "end_timestamp": "2026-12-23T06:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.186220365
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T06:00:00+00:00",
+      "end_timestamp": "2026-12-23T06:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.162848991
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T06:15:00+00:00",
+      "end_timestamp": "2026-12-23T06:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.184728378
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T06:30:00+00:00",
+      "end_timestamp": "2026-12-23T06:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.19100213700000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T06:45:00+00:00",
+      "end_timestamp": "2026-12-23T07:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.19249412400000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T07:00:00+00:00",
+      "end_timestamp": "2026-12-23T07:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.183078852
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T07:15:00+00:00",
+      "end_timestamp": "2026-12-23T07:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18489518400000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T07:30:00+00:00",
+      "end_timestamp": "2026-12-23T07:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18574774800000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T07:45:00+00:00",
+      "end_timestamp": "2026-12-23T08:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18217995299999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T08:00:00+00:00",
+      "end_timestamp": "2026-12-23T08:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.189380412
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T08:15:00+00:00",
+      "end_timestamp": "2026-12-23T08:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.183885081
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T08:30:00+00:00",
+      "end_timestamp": "2026-12-23T08:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.179103309
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T08:45:00+00:00",
+      "end_timestamp": "2026-12-23T09:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.17124489299999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T09:00:00+00:00",
+      "end_timestamp": "2026-12-23T09:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.189723291
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T09:15:00+00:00",
+      "end_timestamp": "2026-12-23T09:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.177055302
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T09:30:00+00:00",
+      "end_timestamp": "2026-12-23T09:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.175313106
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T09:45:00+00:00",
+      "end_timestamp": "2026-12-23T10:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16564762500000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T10:00:00+00:00",
+      "end_timestamp": "2026-12-23T10:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16465605600000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T10:15:00+00:00",
+      "end_timestamp": "2026-12-23T10:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.162784122
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T10:30:00+00:00",
+      "end_timestamp": "2026-12-23T10:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16137553799999999
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T10:45:00+00:00",
+      "end_timestamp": "2026-12-23T11:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.156501096
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T11:00:00+00:00",
+      "end_timestamp": "2026-12-23T11:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.163089933
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T11:15:00+00:00",
+      "end_timestamp": "2026-12-23T11:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158660307
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T11:30:00+00:00",
+      "end_timestamp": "2026-12-23T11:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15771507299999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T11:45:00+00:00",
+      "end_timestamp": "2026-12-23T12:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158104287
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T12:00:00+00:00",
+      "end_timestamp": "2026-12-23T12:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.155694867
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T12:15:00+00:00",
+      "end_timestamp": "2026-12-23T12:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15601921200000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T12:30:00+00:00",
+      "end_timestamp": "2026-12-23T12:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15992061899999999
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T12:45:00+00:00",
+      "end_timestamp": "2026-12-23T13:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.163497681
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T13:00:00+00:00",
+      "end_timestamp": "2026-12-23T13:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.156278688
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T13:15:00+00:00",
+      "end_timestamp": "2026-12-23T13:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.161968626
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T13:30:00+00:00",
+      "end_timestamp": "2026-12-23T13:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.170244057
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T13:45:00+00:00",
+      "end_timestamp": "2026-12-23T14:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.175350174
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T14:00:00+00:00",
+      "end_timestamp": "2026-12-23T14:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.166055373
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T14:15:00+00:00",
+      "end_timestamp": "2026-12-23T14:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.172792482
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T14:30:00+00:00",
+      "end_timestamp": "2026-12-23T14:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18015974699999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T14:45:00+00:00",
+      "end_timestamp": "2026-12-23T15:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.185284398
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T15:00:00+00:00",
+      "end_timestamp": "2026-12-23T15:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.178121007
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T15:15:00+00:00",
+      "end_timestamp": "2026-12-23T15:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.183152988
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T15:30:00+00:00",
+      "end_timestamp": "2026-12-23T15:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.186757851
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T15:45:00+00:00",
+      "end_timestamp": "2026-12-23T16:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18941748000000003
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T16:00:00+00:00",
+      "end_timestamp": "2026-12-23T16:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18537706799999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T16:15:00+00:00",
+      "end_timestamp": "2026-12-23T16:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.185636544
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T16:30:00+00:00",
+      "end_timestamp": "2026-12-23T16:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.189899364
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T16:45:00+00:00",
+      "end_timestamp": "2026-12-23T17:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18747141
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T17:00:00+00:00",
+      "end_timestamp": "2026-12-23T17:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.190918734
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T17:15:00+00:00",
+      "end_timestamp": "2026-12-23T17:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18951941699999997
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T17:30:00+00:00",
+      "end_timestamp": "2026-12-23T17:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.186692982
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T17:45:00+00:00",
+      "end_timestamp": "2026-12-23T18:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.18261550199999999
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T18:00:00+00:00",
+      "end_timestamp": "2026-12-23T18:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.1927536
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T18:15:00+00:00",
+      "end_timestamp": "2026-12-23T18:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.190056903
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T18:30:00+00:00",
+      "end_timestamp": "2026-12-23T18:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.184487436
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T18:45:00+00:00",
+      "end_timestamp": "2026-12-23T19:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.174877557
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T19:00:00+00:00",
+      "end_timestamp": "2026-12-23T19:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.190844598
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T19:15:00+00:00",
+      "end_timestamp": "2026-12-23T19:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.184088955
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T19:30:00+00:00",
+      "end_timestamp": "2026-12-23T19:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.178408284
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T19:45:00+00:00",
+      "end_timestamp": "2026-12-23T20:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.169484163
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T20:00:00+00:00",
+      "end_timestamp": "2026-12-23T20:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.179195979
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T20:15:00+00:00",
+      "end_timestamp": "2026-12-23T20:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.172495938
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T20:30:00+00:00",
+      "end_timestamp": "2026-12-23T20:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.166018305
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T20:45:00+00:00",
+      "end_timestamp": "2026-12-23T21:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.158808579
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T21:00:00+00:00",
+      "end_timestamp": "2026-12-23T21:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.171726777
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T21:15:00+00:00",
+      "end_timestamp": "2026-12-23T21:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16624071299999998
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T21:30:00+00:00",
+      "end_timestamp": "2026-12-23T21:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.159494337
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T21:45:00+00:00",
+      "end_timestamp": "2026-12-23T22:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15118183799999999
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T22:00:00+00:00",
+      "end_timestamp": "2026-12-23T22:15:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.16414637099999999
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T22:15:00+00:00",
+      "end_timestamp": "2026-12-23T22:30:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.15733512600000002
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T22:30:00+00:00",
+      "end_timestamp": "2026-12-23T22:45:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.150635085
+        }
+      ]
+    },
+    {
+      "start_timestamp": "2026-12-23T22:45:00+00:00",
+      "end_timestamp": "2026-12-23T23:00:00+00:00",
+      "feed_in": [
+        {
+          "unit": "CHF_kWh",
+          "value": 0.14269326599999999
+        }
+      ]
+    }
+  ]
+}
