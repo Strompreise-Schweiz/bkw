@@ -15,7 +15,17 @@
       "2026": "https://data.strompreise-schweiz.ch/bkw/tariffs/2026.json",
       "2027": "https://data.strompreise-schweiz.ch/bkw/tariffs/2027.json"
     },
-    "days": []
+    "days": [
+      {
+        "tariff": "grid-sonne-scheint-plein-soleil-ne7",
+        "name": "Sonne Scheint // Plein Soleil",
+        "years": [
+          2027
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/bkw/tariffs/current/grid-sonne-scheint-plein-soleil-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/bkw/main/data/tariffs/{year}/grid-sonne-scheint-plein-soleil-ne7/{date}.json"
+      }
+    ]
   },
   "publications": [
     {
@@ -24,13 +34,13 @@
       "tariffs": [
         "grid-sonne-scheint-plein-soleil-ne7"
       ],
-      "days": 20,
+      "days": 21,
       "window_days": 30,
       "usual_lead_minutes": 420,
       "latest_lead_minutes": 420,
       "last": {
-        "date": "2026-12-31",
-        "published_at": "2026-12-30T16:00:00+00:00",
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T16:00:00+00:00",
         "basis": "utility",
         "lead_minutes": 420
       },
